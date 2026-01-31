@@ -1,0 +1,212 @@
+<!DOCTYPE html>
+<html lang="uz">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>PDP Junior - Homework 11</title>
+    <!-- Tailwind CSS -->
+    <script src="https://cdn.tailwindcss.com"></script>
+    <!-- Icons -->
+    <link href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css" rel="stylesheet">
+    <!-- Fonts -->
+    <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@400;500;600;700;800&family=Fira+Code:wght@400;500&display=swap" rel="stylesheet">
+
+    <style>
+        body {
+            background-color: #0F172A; /* Dark Blue Background */
+            color: #e2e8f0;
+            font-family: 'Montserrat', sans-serif;
+        }
+
+        .text-pdp { color: #00D1D1; }
+        .bg-pdp { background-color: #00D1D1; }
+        .border-pdp { border-color: #00D1D1; }
+
+        .glass-card {
+            background: rgba(30, 41, 59, 0.7);
+            backdrop-filter: blur(10px);
+            border: 1px solid rgba(51, 65, 85, 0.5);
+            transition: transform 0.3s ease, border-color 0.3s ease;
+        }
+
+        .glass-card:hover {
+            transform: translateY(-5px);
+            border-color: #00D1D1;
+        }
+
+        .code-snippet {
+            font-family: 'Fira Code', monospace;
+            background: rgba(0, 0, 0, 0.3);
+            padding: 2px 6px;
+            border-radius: 4px;
+            color: #00D1D1;
+            font-size: 0.9em;
+        }
+
+        .number-badge {
+            width: 32px;
+            height: 32px;
+            background: rgba(0, 209, 209, 0.1);
+            color: #00D1D1;
+            border: 1px solid #00D1D1;
+            border-radius: 50%;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            font-weight: bold;
+            font-size: 14px;
+        }
+    </style>
+</head>
+<body class="min-h-screen flex flex-col">
+
+    <!-- Header -->
+    <header class="fixed w-full top-0 z-50 h-20 flex items-center justify-between px-6 md:px-12 bg-[#0F172A]/90 backdrop-blur-md border-b border-gray-800">
+        <div class="flex items-center gap-4">
+            <div class="w-10 h-10 rounded-xl bg-pdp flex items-center justify-center text-[#0F172A] text-xl">
+                <i class="fas fa-laptop-code"></i>
+            </div>
+            <div>
+                <h1 class="font-extrabold text-xl text-white tracking-tight">Homework<span class="text-pdp">11</span></h1>
+                <p class="text-xs text-gray-400 font-medium">Kalkulyator & Taqdimot</p>
+            </div>
+        </div>
+
+        <!-- Logo -->
+        <div class="flex items-center gap-2 opacity-80">
+            <span class="text-white font-bold text-lg">PDP</span>
+            <span class="text-pdp font-bold text-sm uppercase tracking-wider">Junior</span>
+        </div>
+    </header>
+
+    <!-- Main Content -->
+    <main class="flex-grow pt-28 pb-12 px-4 md:px-8 w-full max-w-6xl mx-auto">
+
+        <!-- Intro Section -->
+        <div class="text-center mb-12 animate-fade-in-up">
+            <h2 class="text-3xl md:text-4xl font-bold text-white mb-4">Loyiha va Taqdimotga Tayyorgarlik</h2>
+            <p class="text-gray-400 max-w-2xl mx-auto">
+                Quyidagi vazifalarni bajarish orqali siz nafaqat dasturlash ko'nikmangizni, balki o'z fikringizni omma oldida yetkazib berish qobiliyatingizni ham rivojlantirasiz.
+            </p>
+        </div>
+
+        <div class="grid grid-cols-1 lg:grid-cols-2 gap-8">
+
+            <!-- Left Column: Coding Task -->
+            <div class="space-y-6">
+                <div class="flex items-center gap-3 mb-2">
+                    <i class="fas fa-code text-pdp text-xl"></i>
+                    <h3 class="text-xl font-bold text-white">1-Qism: Kodlash</h3>
+                </div>
+
+                <!-- Task Card 1 -->
+                <div class="glass-card rounded-2xl p-6 relative overflow-hidden group">
+                    <div class="absolute top-0 right-0 w-24 h-24 bg-pdp/5 rounded-bl-full -mr-4 -mt-4 transition-all group-hover:bg-pdp/10"></div>
+
+                    <h4 class="text-lg font-bold text-white mb-3 flex items-center gap-2">
+                        <span class="number-badge">1</span> Kalkulyator Tahlili
+                    </h4>
+                    <p class="text-gray-400 text-sm leading-relaxed mb-4">
+                        Darsda yozgan kalkulyator kodingizni har bir qatorini tahlil qiling.
+                        <span class="text-gray-300 font-semibold">Qaysi qator nima vazifa bajarayotganini tushunishingiz shart.</span>
+                        Kodni qayta-qayta yozib mashq qiling.
+                    </p>
+                </div>
+
+                <!-- Task Card 2 -->
+                <div class="glass-card rounded-2xl p-6 relative overflow-hidden group">
+                    <div class="absolute top-0 right-0 w-24 h-24 bg-purple-500/5 rounded-bl-full -mr-4 -mt-4 transition-all group-hover:bg-purple-500/10"></div>
+
+                    <h4 class="text-lg font-bold text-white mb-3 flex items-center gap-2">
+                        <span class="number-badge border-purple-400 text-purple-400 bg-purple-400/10">2</span> Darajaga Oshirish
+                    </h4>
+                    <p class="text-gray-400 text-sm leading-relaxed">
+                        Mavjud kalkulyator kodingizga yangi funksiya qo'shing:
+                        <br>
+                        <span class="text-purple-300 mt-2 block"><i class="fas fa-bolt mr-2"></i>Darajaga oshirish operatori (<code>**</code>)</span>
+                        <br>
+                        Foydalanuvchi darajaga oshirishni tanlaganda, dastur to'g'ri ishlashi kerak.
+                    </p>
+                </div>
+            </div>
+
+            <!-- Right Column: Presentation Task -->
+            <div class="space-y-6">
+                <div class="flex items-center gap-3 mb-2">
+                    <i class="fas fa-chalkboard-teacher text-yellow-400 text-xl"></i>
+                    <h3 class="text-xl font-bold text-white">2-Qism: Taqdimot (Slayd)</h3>
+                </div>
+
+                <div class="glass-card rounded-2xl p-8 border-l-4 border-l-yellow-400">
+                    <p class="text-gray-300 text-sm mb-6 font-medium">
+                        Keyingi darsda har bir o'quvchi o'z loyihasini himoya qiladi. Slaydingizda quyidagi ma'lumotlar bo'lishi <strong>SHART</strong>:
+                    </p>
+
+                    <div class="space-y-6">
+                        <!-- Slide Point 1 -->
+                        <div class="flex gap-4">
+                            <div class="flex-shrink-0 w-8 h-8 rounded bg-gray-800 flex items-center justify-center text-yellow-400 font-bold text-sm">1</div>
+                            <div>
+                                <h5 class="text-white font-bold text-sm">Tanishtiruv</h5>
+                                <ul class="text-gray-400 text-xs mt-1 space-y-1 list-disc pl-4">
+                                    <li>Ism-sharifingiz va ustozingiz</li>
+                                    <li>PDP Junior'da qanchadan beri o'qiyapsiz?</li>
+                                    <li>Sizga biriktirilgan mavzu</li>
+                                </ul>
+                            </div>
+                        </div>
+
+                        <!-- Slide Point 2 -->
+                        <div class="flex gap-4">
+                            <div class="flex-shrink-0 w-8 h-8 rounded bg-gray-800 flex items-center justify-center text-yellow-400 font-bold text-sm">2</div>
+                            <div>
+                                <h5 class="text-white font-bold text-sm">Loyiha Haqida</h5>
+                                <p class="text-gray-400 text-xs mt-1 mb-2">Quyidagi savollarga javob bering:</p>
+                                <div class="bg-black/30 rounded p-3 text-xs text-gray-300 space-y-1 font-mono">
+                                    <p>> Loyiha qancha vaqtda tayyor bo'ldi?</p>
+                                    <p>> Qanday mavzular ishlatildi? (if, input...)</p>
+                                    <p>> Qiyinchiliklar va ularning yechimi?</p>
+                                </div>
+                            </div>
+                        </div>
+
+                        <!-- Slide Point 3 -->
+                        <div class="flex gap-4">
+                            <div class="flex-shrink-0 w-8 h-8 rounded bg-gray-800 flex items-center justify-center text-yellow-400 font-bold text-sm">3</div>
+                            <div>
+                                <h5 class="text-white font-bold text-sm">Vaqt & Yakun</h5>
+                                <p class="text-gray-400 text-xs mt-1">
+                                    Gapirish vaqti: <span class="text-white font-bold">5 - 8 daqiqa</span>.
+                                    <br>
+                                    Yakunda boshqalarning savollariga javob berishga tayyor turing!
+                                </p>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+        </div>
+
+        <!-- Bonus Tip Section -->
+        <div class="mt-10 glass-card rounded-xl p-4 flex items-center justify-between border-green-500/30 bg-green-500/5">
+            <div class="flex items-center gap-4">
+                <div class="w-10 h-10 rounded-full bg-green-500/20 text-green-400 flex items-center justify-center">
+                    <i class="fas fa-star"></i>
+                </div>
+                <div>
+                    <h4 class="text-green-400 font-bold text-sm">Qo'shimcha Ball</h4>
+                    <p class="text-gray-400 text-xs">Taqdimot qilayotgan o'quvchiga mavzu bo'yicha savol bersangiz, qo'shimcha ball olishingiz mumkin!</p>
+                </div>
+            </div>
+        </div>
+
+    </main>
+
+    <!-- Footer -->
+    <footer class="py-6 text-center text-gray-600 text-sm border-t border-gray-800 mt-auto">
+        &copy; 2024 PDP Junior. Barcha huquqlar himoyalangan.
+    </footer>
+
+</body>
+</html>
